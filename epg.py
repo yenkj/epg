@@ -362,6 +362,7 @@ channels_api = [
   "Hallmark_East",
   "Hallmark-Drama",
   "Hallmark-Mysteries_East",
+  "HBO",
   "HBO_East",
   "HBO-2_East",
   "HBO-Comedy_East",
